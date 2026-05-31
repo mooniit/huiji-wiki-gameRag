@@ -1,0 +1,1 @@
+"""Game RAG desktop application."""
